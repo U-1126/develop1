@@ -118,7 +118,7 @@ int main(void)
     data[0] = 0.2*(ang - sin(ang)) / (2 * pi);//X
     data[1] = 0.25 * (1 - cos(ang));//Y
     JustFloat_Printf(data, size);
-    HAL_Delay(1);
+    HAL_Delay(5);
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
